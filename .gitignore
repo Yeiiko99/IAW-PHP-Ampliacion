@@ -1,0 +1,16 @@
+﻿# Sistema operativo
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Dependencias y temporales
+vendor/
+*.log
+*.tmp
+
+# Subidas locales
+subidas/
+uploads/

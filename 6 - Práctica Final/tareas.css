@@ -1,0 +1,22 @@
+/* Code by Yeico */
+#contenedor{
+  margin: 10px;
+}
+
+.tarea {
+  border: 1px solid gray;
+  background-color: #245c73;
+  color: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.35);
+}
+
+.tarea p {
+  font-size: 1.25em;
+}
+
+.botonCompletar, .botonEliminar{
+  float:right;
+}
